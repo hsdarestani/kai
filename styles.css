@@ -819,3 +819,32 @@ button{color:inherit}
   .reveal{opacity:1;transform:none;transition:none}
   *{animation:none!important;transition:none!important}
 }
+/* Detailed service pages and contact cards */
+.kai-service-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
+.kai-service-links a{border:1px solid var(--light-line);padding:28px;display:grid;gap:14px;color:#fff}
+.kai-service-links a:hover,.kai-service-links a:focus-visible{border-color:var(--accent)}
+.kai-service-links strong{font-size:clamp(28px,4vw,48px)}
+.kai-service-links span{color:var(--accent);font-size:15px}
+.kai-contacts{display:grid;gap:14px;margin-top:30px}
+.kai-contact-card{border:1px solid var(--light-line);padding:22px;display:grid;gap:8px;min-width:0}
+.kai-contact-card h3,.kai-contact-card p{margin:0}
+.kai-contact-card p,.kai-contact-card address{font-style:normal;line-height:1.55;color:rgba(255,255,255,.78)}
+.kai-contact-card a{color:var(--accent);overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.form-note a{text-decoration:underline;overflow-wrap:anywhere}
+.kai-detail .hero{min-height:clamp(440px,65vh,680px)}
+.kai-detail .hero h1{font-size:clamp(42px,8vw,95px);line-height:1;overflow-wrap:anywhere}
+.kai-detail .hero-content{padding-bottom:70px}
+.kai-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.kai-detail-card{padding:30px;border:1px solid var(--line);background:var(--white)}
+.kai-detail-card h3{margin:0 0 16px;font-size:23px}
+.kai-detail-card p,.kai-more p{margin:0;line-height:1.65;color:var(--text-soft)}
+.kai-more{margin-top:30px;padding:26px;background:var(--paper-2)}
+.kai-more h3{margin:0 0 12px}
+.kai-detail .contact .kai-contacts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kai-detail .contact .button{margin-top:30px}
+.kai-detail .footer-bottom a{color:#fff}
+.kai-detail .footer-bottom a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid #2772b1;outline-offset:4px}
+@media(min-width:761px) and (max-width:1050px){.main-nav>a:not(.nav-button){display:block;font-size:11px}.main-nav{gap:12px}.nav-wrap{gap:12px}.logo{width:125px}}
+@media(max-width:850px){.kai-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kai-detail .contact .kai-contacts{grid-template-columns:1fr}}
+@media(max-width:560px){.kai-service-links,.kai-detail-grid{grid-template-columns:1fr}.kai-detail-card{padding:22px}.kai-detail .hero{min-height:520px}}

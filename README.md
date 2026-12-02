@@ -31,3 +31,8 @@ Impressum und Datenschutz ergänzen
 Projektbilder bei Bedarf durch echte Referenzen ersetzen
 
 Finale Leistungen mit dem Kunden abstimmen
+
+
+## Erweiterung
+
+Eigenständige Seiten `/reinigung/` und `/sanierung/`, Kontaktdaten beider Ansprechpartner und E-Mail-Anfrage ohne vorgetäuschten Versand. Vor Produktivfreigabe siehe `RELEASE-CHECKLIST.md`.
