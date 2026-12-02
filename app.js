@@ -48,15 +48,13 @@ if("IntersectionObserver" in window && !reduceMotion){
   nodes.forEach(function(node){ node.classList.add("visible"); });
 }
 
-document.querySelectorAll("[data-demo-form]").forEach(function(form){
+document.querySelectorAll("[data-mailto-form]").forEach(function(form){
   form.addEventListener("submit", function(event){
     event.preventDefault();
     if(!form.reportValidity()) return;
-    var toast = document.querySelector(".toast");
-    if(toast){
-      toast.classList.add("show");
-      window.setTimeout(function(){ toast.classList.remove("show"); }, 3800);
-    }
-    form.reset();
+    var fields=new FormData(form);
+    var subject="Anfrage: "+fields.get("service");
+    var body=["Name: "+fields.get("name"),"Firma: "+fields.get("company"),"E-Mail: "+fields.get("email"),"Telefon: "+fields.get("phone"),"Leistung: "+fields.get("service"),"",fields.get("message")].join("\r\n");
+    window.location.href="mailto:info@kai-dienstleistungen.de?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
   });
 });
